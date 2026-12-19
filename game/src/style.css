@@ -1,0 +1,15 @@
+/* Emberwing Dawn Courier: the page is a dark hangar wall, the canvas is the sky. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #101623; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif; color: #ffe9c4;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+canvas#sky {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  background: #87b7d9; cursor: crosshair; touch-action: none;
+  box-shadow: 0 18px 70px rgba(0, 0, 0, .55);
+}
+#fallback { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+#fallback[hidden] { display: none; }
